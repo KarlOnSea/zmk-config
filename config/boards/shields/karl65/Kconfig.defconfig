@@ -1,0 +1,6 @@
+if SHIELD_KARL65
+
+config ZMK_KEYBOARD_NAME
+    default "Karl65"
+
+endif
