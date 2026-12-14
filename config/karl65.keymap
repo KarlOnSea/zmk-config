@@ -31,7 +31,7 @@
 &kp C_MUTE
 &mo APL
             >;
-            sensor-bindings = <&inc_dec_kp C_VOL_UP C_VOL_DN>;
+            sensor-bindings = <&inc_dec_kp C_VOL_DN C_VOL_UP>;
         };
 
         apl_layer {
@@ -45,7 +45,7 @@
 &trans
 &trans
             >;
-            sensor-bindings = <&inc_dec_kp C_VOL_UP C_VOL_DN>;
+            sensor-bindings = <&inc_dec_kp C_VOL_DN C_VOL_UP>;
         };
 
         fn_layer {
@@ -59,7 +59,7 @@
 &kp C_PP
 &trans
             >;
-            sensor-bindings = <&inc_dec_kp C_NEXT C_PREV>;
+            sensor-bindings = <&inc_dec_kp C_PREV C_NEXT>;
         };
     };
 };
